@@ -1,0 +1,334 @@
+# ========================================
+# Environment & Secrets - CRITICAL
+# ========================================
+.env
+.env.*
+!.env.example
+!.env.test.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.cert
+*.crt
+secrets/
+credentials/
+private/
+
+# Private keys - NEVER commit these
+**/private-key*
+**/privatekey*
+**/private_key*
+**/secret*
+!**/secret*.example
+wallet.json
+keystore/
+mnemonic.txt
+seed.txt
+
+# ========================================
+# Dependencies
+# ========================================
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ========================================
+# Build Outputs
+# ========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.rollup.cache/
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ========================================
+# Testing & Coverage
+# ========================================
+coverage/
+*.lcov
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+jest-results/
+.jest/
+
+# ========================================
+# Logs
+# ========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ========================================
+# OS Files
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+.directory
+
+# ========================================
+# IDE & Editors
+# ========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# IntelliJ/WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# ========================================
+# Rust
+# ========================================
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+debug/
+wasm-pack.log
+
+# ========================================
+# Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+*.cover
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# ========================================
+# Blockchain & Smart Contracts
+# ========================================
+# Foundry
+cache/
+out/
+broadcast/
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Hardhat
+artifacts/
+cache_hardhat/
+typechain/
+typechain-types/
+
+# Truffle
+build/contracts/
+
+# Local blockchain
+.ganache/
+ganache-db/
+
+# ========================================
+# Docker
+# ========================================
+.docker/
+docker-compose.override.yml
+docker-compose.local.yml
+postgres_data/
+redis_data/
+ipfs_data/
+chroma_data/
+
+# ========================================
+# Package Managers
+# ========================================
+.turbo/
+.npm/
+.yarn/
+.pnpm-store/
+.yarnrc.yml
+!.yarnrc.yml.example
+
+# ========================================
+# Temporary Files
+# ========================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+.tmp/
+
+# ========================================
+# Database
+# ========================================
+*.sqlite
+*.sqlite3
+*.db
+data/
+database/
+db-data/
+
+# ========================================
+# Kubernetes
+# ========================================
+# Helm
+**/charts/*.tgz
+**/requirements.lock
+
+# Sensitive configs
+**/secrets.yaml
+**/secrets.yml
+!**/secrets.example.yaml
+
+# ========================================
+# Miscellaneous
+# ========================================
+.vercel
+.netlify
+.serverless/
+.fusebox/
+.dynamodb/
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env.production
+
+# ========================================
+# Project Specific
+# ========================================
+# AI Model Downloads
+models/
+*.onnx
+*.pt
+*.pth
+*.h5
+
+# Blockchain events cache
+events-cache/
+subgraph/generated/
+subgraph/build/
+
+# User uploaded files
+uploads/
+user-data/
+
+# Session stores
+sessions/
+.sessions/
+
+# Rate limiting stores
+.ratelimit/
+
+# ========================================
+# Security Scanning
+# ========================================
+.scannerwork/
+.sonar/
+security-reports/
+audit-reports/
+*.vulnerability-report.*
+
+# ========================================
+# Performance & Profiling
+# ========================================
+*.heapsnapshot
+*.cpuprofile
+.clinic/
+flamegraph*.html
+
+# ========================================
+# Documentation Build
+# ========================================
+docs/_build/
+docs/.docusaurus/
+site/
+.docz/
+
+# ========================================
+# Backup Files
+# ========================================
+backup/
+backups/
+*.backup
+*.bk
+*.back
+
+# ========================================
+# Archive Files (be careful with these)
+# ========================================
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+# Allow specific archives if needed
+!example-data.zip
+
+# ========================================
+# Lock files - Include these!
+# ========================================
+# !package-lock.json
+# !yarn.lock
+# !pnpm-lock.yaml
+# We're using pnpm, so only include:
+!pnpm-lock.yaml
+
+# ========================================
+# Private Files
+# ========================================
+.private/
